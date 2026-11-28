@@ -1,0 +1,84 @@
+/* DealDiver — deep-ocean theme. Dark navy header, teal accents, white
+   cards on a pale blue-grey page. Signal colours: NEW LOW gold, STRONG
+   green, ROUTINE slate. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #eef4f7; color: #12202b; line-height: 1.45; }
+a { color: #0b6e6e; }
+.hero { background: linear-gradient(160deg, #062a44 0%, #0b4a63 60%, #0b6e6e 100%); color: #fff; padding: 34px 20px 28px; }
+.hero-inner { max-width: 1180px; margin: 0 auto; }
+.hero h1 { margin: 0; font-size: 42px; letter-spacing: -0.5px; }
+.tagline { margin: 6px 0 0; font-size: 19px; color: #bfe8e2; }
+.stamp { margin: 10px 0 0; font-size: 13px; color: #9fc6d8; }
+main { max-width: 1180px; margin: 0 auto; padding: 20px 16px 8px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 4px 0 22px; }
+.stat { background: #fff; border: 1px solid #d5e2e8; border-radius: 12px; padding: 14px 16px; text-align: center; }
+.stat-num { display: block; font-size: 28px; font-weight: 800; color: #0b4a63; }
+.stat-lbl { font-size: 13px; color: #5a6b76; text-transform: uppercase; letter-spacing: 0.4px; }
+.dives-wrap h2, h2 { margin: 0 0 4px; font-size: 21px; color: #0b4a63; }
+.hint { margin: 0 0 10px; color: #5a6b76; font-size: 14px; }
+.dives { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-bottom: 22px; }
+.dive { display: block; background: #062a44; color: #fff; text-decoration: none; border-radius: 10px; padding: 12px; }
+.dive-rank { display: block; font-size: 12px; color: #7fd1c6; font-weight: 700; }
+.dive-name { display: block; font-size: 13px; font-weight: 600; margin: 4px 0; min-height: 34px; }
+.dive-pct { display: block; font-size: 13px; color: #ffd97a; font-weight: 700; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+.toolbar input, .toolbar select, .toolbar button { font: inherit; padding: 9px 10px; border: 1px solid #b9cbd4; border-radius: 8px; background: #fff; color: #12202b; }
+.toolbar input { flex: 2 1 220px; }
+.toolbar select { flex: 1 1 130px; }
+.toolbar button { background: #0b4a63; color: #fff; border-color: #0b4a63; cursor: pointer; font-weight: 600; }
+.result-count { color: #5a6b76; font-size: 14px; margin: 0 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.grid.similar { grid-template-columns: repeat(3, 1fr); margin-top: 10px; }
+.card { background: #fff; border: 1px solid #d5e2e8; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; }
+.card-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #e3eef2; color: #0b4a63; }
+.chip.cat { background: #eef4f7; color: #4c5f6b; font-weight: 600; }
+.signal { font-size: 11px; font-weight: 800; letter-spacing: 0.5px; padding: 3px 8px; border-radius: 999px; margin-left: auto; }
+.sig-newlow { background: #ffe9a8; color: #7a5200; }
+.sig-strong { background: #c9f0d4; color: #145c2e; }
+.sig-routine { background: #e2e8ec; color: #4c5f6b; }
+.card-name { margin: 10px 0 8px; font-size: 17px; line-height: 1.3; }
+.card-name a { color: #12202b; text-decoration: none; }
+.card-name a:hover { color: #0b6e6e; text-decoration: underline; }
+.price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.sale { font-size: 26px; font-weight: 800; color: #0b4a63; }
+.usual { font-size: 15px; color: #7a8a94; text-decoration: line-through; }
+.save-badge { font-size: 13px; font-weight: 700; color: #145c2e; background: #e3f6ea; padding: 2px 8px; border-radius: 999px; }
+.depth { position: relative; height: 18px; background: #e3eef2; border-radius: 999px; margin: 10px 0 4px; overflow: hidden; }
+.depth-fill { display: block; height: 100%; background: linear-gradient(90deg, #0b6e6e, #19a7a0); border-radius: 999px; }
+.depth-label { position: absolute; inset: 0; text-align: center; font-size: 11px; font-weight: 700; line-height: 18px; color: #0b4a63; }
+.blurb { font-size: 14px; color: #33454f; margin: 8px 0; flex: 1; }
+.card-meta { font-size: 12px; color: #7a8a94; display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
+.card-actions { display: flex; gap: 8px; }
+.btn-store, .btn-detail { display: inline-block; text-decoration: none; font-weight: 700; font-size: 14px; padding: 8px 12px; border-radius: 8px; }
+.btn-store { background: #0b6e6e; color: #fff; }
+.btn-detail { border: 1px solid #0b6e6e; color: #0b6e6e; }
+.empty { background: #fff; border: 1px solid #d5e2e8; border-radius: 12px; padding: 30px; text-align: center; }
+.detail { background: #fff; border: 1px solid #d5e2e8; border-radius: 12px; padding: 20px 22px; }
+.back { font-weight: 700; }
+.detail-head { display: flex; gap: 6px; align-items: center; margin: 12px 0 6px; }
+.detail h2 { font-size: 26px; margin: 0 0 14px; }
+.detail-prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 6px; }
+.detail-prices .lbl { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; color: #5a6b76; }
+.detail-prices .big { font-size: 28px; font-weight: 800; color: #0b4a63; }
+.detail-prices .struck { text-decoration: line-through; color: #7a8a94; }
+.detail-prices .save { color: #145c2e; }
+.verdict { background: #eef7f5; border-left: 4px solid #0b6e6e; border-radius: 8px; padding: 12px 14px; margin: 16px 0; }
+.verdict p { margin: 6px 0 0; }
+.detail-meta p { margin: 6px 0; }
+.detail h3 { margin: 22px 0 4px; }
+footer { max-width: 1180px; margin: 8px auto 30px; padding: 0 16px; color: #4c5f6b; font-size: 14px; }
+footer h2 { font-size: 18px; }
+.fine { font-size: 13px; color: #7a8a94; }
+@media (max-width: 900px) {
+  .grid, .grid.similar { grid-template-columns: repeat(2, 1fr); }
+  .dives { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .hero h1 { font-size: 32px; }
+  .grid, .grid.similar { grid-template-columns: 1fr; }
+  .dives { grid-template-columns: 1fr; }
+  .detail-prices { grid-template-columns: 1fr; }
+  .toolbar input { flex-basis: 100%; }
+}

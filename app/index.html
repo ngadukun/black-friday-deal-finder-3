@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealDiver — Black Friday Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>🤿 DealDiver</h1>
+    <p class="tagline">How deep does each Black Friday price really cut?</p>
+    <p class="stamp" id="checked-stamp">Prices checked 28 Nov 2026 · 70 deals</p>
+  </div>
+</header>
+
+<main>
+  <section class="stats" id="stats" aria-label="Sale totals"></section>
+
+  <section class="dives-wrap">
+    <h2>Deepest dives</h2>
+    <p class="hint">The five biggest percentage cuts in the sale, ranked by depth.</p>
+    <div class="dives" id="dives"></div>
+  </section>
+
+  <section id="home">
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search deals — try “sony”, “lego”, “tv”…" aria-label="Search deals">
+      <select id="category" aria-label="Filter by category"></select>
+      <select id="store" aria-label="Filter by store"></select>
+      <select id="band" aria-label="Filter by discount"></select>
+      <select id="signal" aria-label="Filter by signal"></select>
+      <select id="sort" aria-label="Sort deals"></select>
+      <button id="clear" type="button">Clear</button>
+    </div>
+    <p class="result-count" id="result-count"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="detail" hidden></section>
+</main>
+
+<footer>
+  <h2>How we check</h2>
+  <p>Every price on this page was read live on 28 Nov 2026 from the deal
+  roundup named on its card. “Usual price” is the list price the source
+  quotes. Signals are honest: NEW LOW means the source calls it an
+  all-time low, STRONG is a deep cut, ROUTINE is an ordinary sale.</p>
+  <p id="sources"></p>
+  <p class="fine">DealDiver is an entry for the make.fun Black Friday deal
+  finder bounty. Store links go to the retailer's search for the exact
+  product. Prices change — check the store page before you buy.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="filters.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
